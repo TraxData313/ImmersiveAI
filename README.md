@@ -282,3 +282,24 @@ Close the game (or sit at the main menu) before deploying — otherwise the DLL 
 `deploy.ps1` installs the local build as **"Immersive AI (dev)"** (module id `ImmersiveAI.Dev`),
 so it can sit beside a Steam Workshop subscription in the launcher — enable the (dev) entry to
 test your changes, the plain one to test the shipped mod, never both at once.
+
+**For Linux**
+
+Clone the repository from github using git clone, then install dotnet (the below instructions will install it locally in the repository).
+
+```
+mkdir .dotnet
+curl -fsSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh
+bash /tmp/dotnet-install.sh --channel 8.0 --install-dir "$PWD/.dotnet" --no-path
+```
+
+The following commands are available:
+
+```bash (Linux)
+./build.sh build                                        # build everything
+./build.sh test                                         # Core unit tests (keep green)
+./tools/deploy.sh                                       # build + install into the game
+./tools/package.sh                                       # clean dist layout + Workshop zip
+```
+
+
