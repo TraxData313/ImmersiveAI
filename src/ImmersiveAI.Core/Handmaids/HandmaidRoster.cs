@@ -79,7 +79,7 @@ namespace ImmersiveAI.Core.Handmaids
             "I know herbs and wounds, {title}. I can keep your men alive.",
             "My mother. She said a soft answer turns away wrath, and she lived so until the day they killed her.",
             "My mother",
-            "<BodyProperties version='4' age='19' weight='0.35' build='0.3' key='0003BC04930040045777787767858774A8877A646564D78598878866777137230074500207847874000000000000000000000000000000000000000000E00002' />");
+            "<BodyProperties version='4' age='22' weight='0.2' build='0.3' key='0012C8050000400A9777777ABBA4877477B77979A768B6577DC7EA7F779777870074300307947978000000000000000000000000000000000000000000E01002' />");
 
         public static readonly HandmaidGirl Yasmin = new HandmaidGirl(
             "yasmin", "Yasmin", "aserai", "Aserai", "desert_bandits", "spc_wanderer_aserai_8", "Zawji",
@@ -87,7 +87,7 @@ namespace ImmersiveAI.Core.Handmaids
             "I can reckon weights and prices, {title}. No trader will cheat your purse while I watch it.",
             "An old holy man who kept the well by our street. He told me a quiet heart is worth more than my father's whole storehouse.",
             "The old holy man who kept the well by our street",
-            "<BodyProperties version='4' age='20' weight='0.22' build='0.3' key='0024E00D9400400A83777A77C7A235716DC77B5D7767F7117DA6D86B77A747440074300207F0BD70000000000000000000000000000000000000000000E01002' />");
+            "<BodyProperties version='4' age='23' weight='0.28' build='0.4' key='001EE80E9400400E597455877AA7956455687A785758A845C5868C59777799640176401407837733000000000000000000000000000000000000000000F01002' />");
 
         public static readonly HandmaidGirl Alys = new HandmaidGirl(
             "alys", "Alys", "vlandia", "Vlandia", "forest_bandits", "spc_wanderer_vlandia_9", "Messire",
@@ -95,7 +95,7 @@ namespace ImmersiveAI.Core.Handmaids
             "I can cook for many from little, {title}, and mend, and move through a wood unheard.",
             "My mother, while she lived. She never raised her voice, and she taught me to pray before I sleep.",
             "My mother",
-            "<BodyProperties version='4' age='18' weight='0.2' build='0.3' key='00099404530040045777787767948772A98779666474E785A9A8C866777127130A7430A208847874000000000000000000000000000000000000000000E04002' />");
+            "<BodyProperties version='4' age='23' weight='0.28' build='0.4' key='0015A00B9300400E6972533699A3444566587896842A8935C5968C49777798850176401407546734000000000000000000000000000000000000000000F02002' />");
 
         public static readonly HandmaidGirl Nessa = new HandmaidGirl(
             "nessa", "Nessa", "battania", "Battania", "mountain_bandits", "spc_wanderer_battania_0", "M'fhear",
@@ -103,7 +103,7 @@ namespace ImmersiveAI.Core.Handmaids
             "I can set a bone and cool a fever, {title}.",
             "The old hermit who taught me my herbs. He said the hand that heals must not be proud.",
             "The old hermit who taught me my herbs",
-            "<BodyProperties version='4' age='19' weight='0.35' build='0.3' key='0019d8078000400157777875678877748a8779636774c78596a99767775157450074500207866875000000000000000000000000000000000000000000e01002' />");
+            "<BodyProperties version='4' age='22' weight='0.2' build='0.3' key='00119C071300400A9777777ABBA4877477B77979A768B6577DC7EA7F779777870074300307947978000000000000000000000000000000000000000000E01002' />");
 
         public static readonly HandmaidGirl Ayla = new HandmaidGirl(
             "ayla", "Ayla", "khuzait", "Khuzait", "steppe_bandits", "spc_wanderer_khuzait_9", "Nökhör mini",
@@ -111,7 +111,7 @@ namespace ImmersiveAI.Core.Handmaids
             "I can ride all day, {title}. I know horses, and the roads the caravans keep.",
             "My grandmother. She said the grass that bends is still standing after the storm.",
             "My grandmother",
-            "<BodyProperties version='4' age='21' weight='0.2' build='0.3' key='000AEC0ED300400AB77777777AA4977474877A6B77BB878A7CD6E77F777777750074300207919671000000000000000000000000000000000000000000E01002' />");
+            "<BodyProperties version='4' age='23' weight='0.28' build='0.4' key='0019D40CD400400AF9775572C573244363967A2A72DD2411B89789667A78A8A50176401407765636000000000000000000000000000000000000000000F01002' />");
 
         /// <summary>All five, in the order the dev pick list shows them after the den's own girl.</summary>
         public static IReadOnlyList<HandmaidGirl> All { get; } = new[] { Neya, Yasmin, Alys, Nessa, Ayla };
